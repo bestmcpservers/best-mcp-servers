@@ -1,0 +1,52 @@
+name: Validate submission
+
+# The job runs main's scripts and reads data/servers.json from the pull request through the API, as text.
+# Never check out, install or run anything from the pull request here. A pull request could still edit
+# this file in its own copy: a run from outside waits for the owner's approval, and
+# merges run main's check once more. GitHub blocks pull_request_target on public repositories.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: validate-${{ github.event_name }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, main only
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Check the submission
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+          OWNER_APPROVAL: ${{ vars.OWNER_APPROVAL }}  # Only the owner can set it. See check_submission.py.
+        run: python3 scripts/check_submission.py --repo "$GITHUB_REPOSITORY" --pr "$PR" --sha "$SHA"
+
+  catalog:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - run: python3 scripts/validate_listing.py --local

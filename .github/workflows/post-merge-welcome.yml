@@ -1,0 +1,30 @@
+name: Post-merge welcome
+
+# Runs after a merge, on main's own files. A pull request from a fork gets a read-only token, so the
+# comment cannot be sent from its own run.
+on:
+  push:
+    branches: [main]
+    paths: [data/servers.json]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Comment with listing URL and badge snippets
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pr=$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/pulls" --jq '[.[] | select(.merged_at != null)][0].number // empty')
+          [ -n "$pr" ] || { echo "This commit did not come from a pull request."; exit 0; }
+          gh api "repos/$GITHUB_REPOSITORY/pulls/$pr" --jq '{pull_request: .}' > "$RUNNER_TEMP/pr.json"
+          PR_EVENT="$RUNNER_TEMP/pr.json" python3 scripts/post_merge_welcome.py

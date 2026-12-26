@@ -1,0 +1,51 @@
+name: Update or report a listing
+description: Suggest a correction to a listed server, request Verified after adding the badge, or report a broken listing.
+title: "[Update]: "
+labels: ["update"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to correct a listing, report a dead link or broken MCP endpoint, or request an upgrade from Standard to Verified (Verified Fast-Track). Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before submitting, and include the live page URL in the Badge URL field so we can verify it and upgrade the listing right away.
+  - type: input
+    id: server
+    attributes:
+      label: Server name
+    validations:
+      required: true
+  - type: input
+    id: listing
+    attributes:
+      label: Listing URL on bestmcpservers.ai
+      placeholder: https://bestmcpservers.ai/servers/...
+    validations:
+      required: false
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of update is this?
+      options:
+        - Wrong or outdated description
+        - Wrong links (repo, docs, website, endpoint)
+        - Wrong category
+        - Server is archived, unmaintained or no longer available
+        - Server was renamed or moved
+        - Request Verified after adding the BestMCPServers.ai badge
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: badge_url
+    attributes:
+      label: Badge URL (for Verified requests)
+      description: Live URL of the public page on your official website or docs domain that hosts the Listed on BestMCPServers.ai badge. Add the badge before submitting. A GitHub README alone does not qualify for Verified status.
+      placeholder: https://example.com or https://example.com/docs/mcp
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe the change and link to a source (README, docs, release notes) if you can.
+    validations:
+      required: true

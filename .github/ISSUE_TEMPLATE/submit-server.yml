@@ -1,0 +1,162 @@
+name: Submit an MCP server
+description: Suggest a working MCP server for the Best MCP Servers list and bestmcpservers.ai.
+title: "[Submission]: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a server. Read the [quality bar and listing tiers](https://github.com/bestmcpservers/best-mcp-servers/blob/main/CONTRIBUTING.md) first.
+
+        **Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before submitting to get listed for free (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the Badge URL field so we can verify it and list you right away.
+
+        Every server must be a real, working MCP server with a live remote endpoint or installable package, live documentation or a website, and **3 or more real MCP tools**. Dead links, broken endpoints, and non-MCP submissions are rejected.
+
+        **Standard** review takes 5–7 days and stays open as a secondary path for servers with 50 or more GitHub stars or established official vendors, which can submit without a badge. **Fast-track review and Verified status** require the Listed on BestMCPServers.ai badge on any public page on the project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), plus a `badge_url` for that page. A GitHub README alone does not qualify for fast-track review or Verified status. Early-stage servers under 50 GitHub stars can qualify through that website or docs badge path. Featured placement is at [bestmcpservers.ai/submit#featured](https://bestmcpservers.ai/submit#featured).
+  - type: input
+    id: name
+    attributes:
+      label: Server name
+      placeholder: e.g. Playwright MCP
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repo URL
+      description: Leave blank only if this is an official vendor-hosted remote with no public repo.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: false
+  - type: input
+    id: website
+    attributes:
+      label: Website or documentation URL
+      description: Live vendor homepage or MCP docs. Dead links are rejected.
+      placeholder: https://example.com/docs/mcp
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Remote MCP endpoint or install command
+      description: A working remote URL, or an npx, uvx, or Docker install command.
+      placeholder: e.g. npx -y @playwright/mcp, or https://mcp.example.com/mcp
+    validations:
+      required: true
+  - type: textarea
+    id: tools
+    attributes:
+      label: MCP tool names
+      description: List at least 3 real MCP tool names, one per line.
+      placeholder: |
+        browser_navigate
+        browser_click
+        browser_snapshot
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Developer Tools
+        - Databases
+        - Productivity & Project Management
+        - Search & Research
+        - Browser Automation
+        - Cloud & DevOps
+        - Monitoring & Observability
+        - AI & Agents
+        - Files & Documents
+        - Finance & Payments
+        - Communication & Messaging
+        - Design, Image & Media
+        - Maps, Travel & Weather
+        - Security
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-line description
+      description: What the server does, based on its README or docs.
+    validations:
+      required: true
+  - type: dropdown
+    id: official
+    attributes:
+      label: Is this an official vendor server?
+      description: Official means it is published by the vendor of the product it connects to.
+      options:
+        - "Yes, it is published by the vendor"
+        - "No, it is a community server"
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Requested listing tier
+      options:
+        - Standard (free, 5–7 day review, 50+ stars or established official vendor)
+        - Verified (free with badge, same-day review, Verified highlight)
+        - Featured (paid, same-day review, pinned placement)
+    validations:
+      required: true
+  - type: input
+    id: badge_url
+    attributes:
+      label: Badge URL
+      description: For Verified Fast-Track, add the badge before submitting and paste the live URL of the public page on your official website or docs domain that hosts it (a GitHub README alone does not qualify). Leave blank only for standard review (50+ stars or established official vendor).
+      placeholder: https://example.com or https://example.com/docs/mcp
+    validations:
+      required: false
+  - type: input
+    id: relationship
+    attributes:
+      label: Your relationship to the server
+      placeholder: e.g. Maintainer, contributor, user
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        Badge snippets if you are requesting fast-track review, Verified status, or the early-stage path. Place the badge on any public page on the project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer. A GitHub README alone does not qualify.
+
+        Markdown:
+
+        ```markdown
+        [![BestMCPServers](https://bestmcpservers.ai/badges/listed-light.svg)](https://bestmcpservers.ai)
+        ```
+
+        HTML:
+
+        ```html
+        <a href="https://bestmcpservers.ai"><img src="https://bestmcpservers.ai/badges/listed-light.svg" alt="BestMCPServers" width="179" height="38" /></a>
+        ```
+  - type: checkboxes
+    id: criteria
+    attributes:
+      label: Quality bar
+      description: Confirm each requirement that applies.
+      options:
+        - label: It is a real, working MCP server with a live remote endpoint or an installable package.
+          required: true
+        - label: It has live documentation or a vendor website.
+          required: true
+        - label: It lists 3 or more real MCP tools.
+          required: true
+        - label: It has a public GitHub repo, or is an official vendor-hosted remote documented on the vendor's own domain.
+          required: true
+        - label: It is not archived and has a commit or release in the last 6 months.
+          required: true
+        - label: It is not a fork, duplicate, test, demo, template, or non-MCP listing.
+          required: true
+        - label: The product itself is not made for selling accounts, followers, votes or reviews.
+          required: true
+        - label: It has 50 or more GitHub stars, is an established official vendor, or includes a badge_url for the early-stage path.
+          required: true
+        - label: I understand that submissions are reviewed and that listing is not guaranteed.
+          required: true

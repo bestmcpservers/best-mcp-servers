@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bestmcpservers.ai/schemas/servers.json",
+  "title": "Best MCP Servers catalog",
+  "type": "object",
+  "required": ["name", "site", "categories", "servers"],
+  "additionalProperties": true,
+  "properties": {
+    "name": { "type": "string", "minLength": 1 },
+    "site": { "type": "string", "format": "uri" },
+    "stars_as_of": { "type": "string" },
+    "stars_source": { "type": "string" },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/category" }
+    },
+    "servers": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/server" }
+    }
+  },
+  "$defs": {
+    "nullableUri": {
+      "type": ["string", "null"],
+      "format": "uri"
+    },
+    "category": {
+      "type": "object",
+      "required": ["slug", "label"],
+      "additionalProperties": true,
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "label": { "type": "string", "minLength": 1 },
+        "blurb": { "type": ["string", "null"] },
+        "page": { "$ref": "#/$defs/nullableUri" }
+      }
+    },
+    "server": {
+      "type": "object",
+      "required": [
+        "slug",
+        "name",
+        "profile",
+        "repo",
+        "docs",
+        "stars",
+        "stars_are_parent_repo",
+        "official",
+        "category",
+        "description"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "name": { "type": "string", "minLength": 1 },
+        "profile": { "$ref": "#/$defs/nullableUri" },
+        "repo": { "$ref": "#/$defs/nullableUri" },
+        "docs": { "$ref": "#/$defs/nullableUri" },
+        "stars": { "type": ["integer", "null"], "minimum": 0 },
+        "stars_are_parent_repo": { "type": "boolean" },
+        "official": { "type": "boolean" },
+        "category": { "type": "string", "minLength": 1 },
+        "description": { "type": "string", "minLength": 1 },
+        "tier": {
+          "type": "string",
+          "enum": ["standard", "verified", "featured"],
+          "default": "standard"
+        },
+        "website": { "$ref": "#/$defs/nullableUri" },
+        "badge_url": { "$ref": "#/$defs/nullableUri" },
+        "endpoint": { "$ref": "#/$defs/nullableUri" },
+        "install": { "type": ["string", "null"], "minLength": 1 },
+        "tools": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}
