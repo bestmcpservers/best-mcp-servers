@@ -1,6 +1,6 @@
 # Contributing to Best MCP Servers
 
-Thanks for helping keep [bestmcpservers.ai](https://bestmcpservers.ai) and this list useful. You can suggest a new MCP server, propose a change to an existing listing, or report a problem.
+Thanks for helping keep [bestmcpservers.ai](https://bestmcpservers.ai) and this list useful. You can suggest a new MCP server, propose a change to an existing listing, or report a problem. A pull request is the preferred way to submit a new server. Prefer not to open a PR? Use the submission form.
 
 **Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before opening your PR to get listed for free (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the PR description or the `badge_url` field so we can verify it and merge right away.
 
@@ -10,8 +10,8 @@ Standard review stays open as a secondary path: established major vendors and pr
 
 | What | How |
 | --- | --- |
-| Suggest a new server | [Open a submission issue](https://github.com/bestmcpservers/best-mcp-servers/issues/new?template=submit-server.yml) |
-| Add a server yourself | Open a pull request that adds it to [`data/servers.json`](data/servers.json) |
+| Add a new server (preferred) | Open a pull request that adds it to [`data/servers.json`](data/servers.json) |
+| Suggest a new server without a PR | [Use the submission form](https://github.com/bestmcpservers/best-mcp-servers/issues/new?template=submit-server.yml) |
 | Fix or report a listing | [Open an update issue](https://github.com/bestmcpservers/best-mcp-servers/issues/new?template=update-listing.yml) |
 | Request Featured placement | See [bestmcpservers.ai/submit#featured](https://bestmcpservers.ai/submit#featured) |
 
@@ -158,6 +158,8 @@ A weekly workflow re-checks listed URLs and Verified badges.
    ```
 
 4. Commit `data/servers.json` (and `README.md` if you rebuilt it), then open a pull request and fill in the checklist.
+
+Prefer not to open a PR? Use the [submission form](https://github.com/bestmcpservers/best-mcp-servers/issues/new?template=submit-server.yml) with the same details.
 
 ## Review process
 
