@@ -8,6 +8,8 @@ body:
       value: |
         Thanks for suggesting a server. Read the [quality bar and listing tiers](https://github.com/bestmcpservers/best-mcp-servers/blob/main/CONTRIBUTING.md) first.
 
+        This form is the fallback for people who prefer not to open a pull request. A pull request is the preferred way to submit: see [Adding a server by pull request](https://github.com/bestmcpservers/best-mcp-servers/blob/main/CONTRIBUTING.md#adding-a-server-by-pull-request).
+
         **Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before submitting to get listed for free (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the Badge URL field so we can verify it and list you right away.
 
         Every server must be a real, working MCP server with a live remote endpoint or installable package, live documentation or a website, and **3 or more real MCP tools**. Dead links, broken endpoints, and non-MCP submissions are rejected.

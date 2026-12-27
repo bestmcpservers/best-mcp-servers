@@ -73,7 +73,7 @@ def server_line(s):
     if s.get("stars") is not None:
         label = "parent repo" if s.get("stars_are_parent_repo") else ""
         parts.append(f"★ {fmt_stars(s['stars'])}" + (f" ({label})" if label else ""))
-    return "- " + " · ".join(parts) + f" — {s['description']}"
+    return "- " + " · ".join(parts) + f" - {s['description']}"
 
 
 def render(data):
@@ -150,8 +150,8 @@ def render(data):
     L.append("")
     L.append("There are two ways to suggest a server:")
     L.append("")
-    L.append(f"1. **Open a submission issue:** [Submit an MCP server]({SUBMIT_ISSUE}). Fill in the form, including website, tools, and install or remote endpoint.")
-    L.append("2. **Open a pull request:** add the server to [`data/servers.json`](data/servers.json) and run `python3 scripts/generate_readme.py` to rebuild this README. See [CONTRIBUTING.md](CONTRIBUTING.md).")
+    L.append("1. **Open a pull request (preferred):** add the server to [`data/servers.json`](data/servers.json) and run `python3 scripts/generate_readme.py` to rebuild this README. See [CONTRIBUTING.md](CONTRIBUTING.md#adding-a-server-by-pull-request).")
+    L.append(f"2. **Prefer not to open a PR?** Use the [submission form]({SUBMIT_ISSUE}) instead. Fill in the form, including website, tools, and install or remote endpoint.")
     L.append("")
     L.append(f"To fix or report an existing listing, [open an update issue]({UPDATE_ISSUE}).")
     L.append("")
