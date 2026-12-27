@@ -1,5 +1,3 @@
-Thanks for submitting with a pull request, the preferred way to add a server to this list.
-
 **Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before opening your PR to get listed for free (Verified Fast-Track).** Make sure the badge is live before you submit, and paste the live page URL in the Badge URL field below so we can verify it and merge right away. Standard review stays open as a secondary path for established major vendors and projects with 50 or more GitHub stars, which can submit without a badge.
 
 ## What does this PR change?

@@ -1688,7 +1688,7 @@
       "stars_are_parent_repo": false,
       "official": true,
       "category": "finance",
-      "description": "OKX trading MCP server, connect AI agents to spot, swap, futures, options & grid bots via the Model Context Protocol.",
+      "description": "OKX trading MCP server — connect AI agents to spot, swap, futures, options & grid bots via the Model Context Protocol.",
       "tools": [
         "okx-trade-mcp",
         "okx-trade-cli",
@@ -1729,7 +1729,7 @@
       "stars_are_parent_repo": false,
       "official": true,
       "category": "design-media",
-      "description": "Local MCP server for ComfyUI, run your local ComfyUI from AI agents.",
+      "description": "Local MCP server for ComfyUI — run your local ComfyUI from AI agents.",
       "tools": [
         "run_template",
         "spend_consent_required",
@@ -2357,7 +2357,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "databases",
-      "description": "BLA (bla-agents / Blind LLM Agents), Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors &.",
+      "description": "BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors &.",
       "tools": [
         "bla_weave_plan",
         "bla_verify_weave",
@@ -2695,7 +2695,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "design-media",
-      "description": "MCP server and Claude Code skill for Excalidraw, programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.",
+      "description": "MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.",
       "tools": [
         "export_to_image",
         "get_canvas_screenshot",
@@ -2714,7 +2714,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "browser",
-      "description": "Fast, local-first web content extraction for LLMs. Scrape, crawl, extract structured data, all from Rust. CLI, REST API, and MCP server.",
+      "description": "Fast, local-first web content extraction for LLMs. Scrape, crawl, extract structured data — all from Rust. CLI, REST API, and MCP server.",
       "tools": [
         "list_extractors",
         "vertical_scrape",
@@ -2846,7 +2846,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "browser",
-      "description": "A search-first, profile-aware reverse-engineering workspace for AI agents, 735 tools across 36 domains in one MCP server.",
+      "description": "A search-first, profile-aware reverse-engineering workspace for AI agents — 735 tools across 36 domains in one MCP server.",
       "tools": [
         "proxy_start",
         "devtools_cdp_send",
@@ -3007,7 +3007,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "security",
-      "description": "Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs, CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal, and more.",
+      "description": "Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal, and more.",
       "tools": [
         "triage_cve",
         "lookup_cve",
@@ -3073,7 +3073,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "security",
-      "description": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel, evidence-cited. CLI, MCP server and a local web app that uses.",
+      "description": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses.",
       "tools": [
         "reverse_engineer_marketing",
         "get_evidence",
@@ -3373,7 +3373,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "security",
-      "description": "Stop your AI from making things up, it proposes, deterministic tools decide, every claim checked against ground truth with evidence. Grounded facts and context survive resets.",
+      "description": "Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. Grounded facts and context survive resets.",
       "tools": [
         "parse-pe",
         "pattern-scan",
@@ -3727,7 +3727,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "security",
-      "description": "Local-first, agent-native control plane for ComfyUI, MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in.",
+      "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in.",
       "tools": [
         "list_packs",
         "panel_load_workflow",
@@ -3792,7 +3792,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "cloud-devops",
-      "description": "MCP Server：让 AI Agent 用一个 API Key 调用中国数据, 裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报；支持远程 Streamable HTTP 与本地 stdio。MCP server for Chinese legal data (laws.",
+      "description": "MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报；支持远程 Streamable HTTP 与本地 stdio。MCP server for Chinese legal data (laws.",
       "tools": [
         "list_capabilities",
         "legal_case_search",
@@ -4392,7 +4392,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "design-media",
-      "description": "Adobe Premiere Pro MCP, independent, local-first server for supported workflows. Connect Claude, Codex, or Cursor through a local CEP bridge.",
+      "description": "Adobe Premiere Pro MCP — independent, local-first server for supported workflows. Connect Claude, Codex, or Cursor through a local CEP bridge.",
       "tools": [
         "get_project_info",
         "get_active_sequence",
@@ -4530,7 +4530,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "ai-llm",
-      "description": "MCP server for Coolify, 42 optimized tools for managing self-hosted PaaS through AI assistants.",
+      "description": "MCP server for Coolify — 42 optimized tools for managing self-hosted PaaS through AI assistants.",
       "tools": [
         "troubleshoot_application",
         "explain_failed_deploy",
@@ -4980,7 +4980,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "security",
-      "description": "tool MCP server for dark web intelligence, breach data, ransomware tracking, Tor .onion access, malware analysis, blockchain intel, exploit search, stealer logs.",
+      "description": "tool MCP server for dark web intelligence — breach data, ransomware tracking, Tor .onion access, malware analysis, blockchain intel, exploit search, stealer logs.",
       "tools": [
         "tor_status",
         "tor_fetch_onion",
@@ -5135,7 +5135,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "productivity",
-      "description": "Odoo MCP for AI agents, gated writes, multi-instance. Hosted product: https://erpipe.com.",
+      "description": "Odoo MCP for AI agents — gated writes, multi-instance. Hosted product: https://erpipe.com.",
       "tools": [
         "list_models",
         "get_model_fields",
@@ -5399,7 +5399,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "design-media",
-      "description": "MCP server for Adobe Illustrator with 63 tools, read, create, and export design data. Everything the official Illustrator MCP (beta) can do and more, on stable Illustrator.",
+      "description": "MCP server for Adobe Illustrator with 63 tools — read, create, and export design data. Everything the official Illustrator MCP (beta) can do and more, on stable Illustrator.",
       "tools": [
         "get_document_info",
         "get_artboards",
@@ -6024,7 +6024,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "maps-travel",
-      "description": "MCP server for Wanderlog, build and edit trip itineraries through conversation.",
+      "description": "MCP server for Wanderlog — build and edit trip itineraries through conversation.",
       "tools": [
         "wanderlog_list_trips",
         "wanderlog_get_trip",
@@ -6083,7 +6083,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "dev-tools",
-      "description": "A headless, agentic debugger over MCP, let your AI agents debug running programs in seven languages.",
+      "description": "A headless, agentic debugger over MCP — let your AI agents debug running programs in seven languages.",
       "tools": [
         "create_debug_session",
         "list_debug_sessions",
@@ -6152,7 +6152,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "productivity",
-      "description": "MCP server for Garmin Connect, access 61 health, fitness and activity tools from any AI assistant.",
+      "description": "MCP server for Garmin Connect — access 61 health, fitness and activity tools from any AI assistant.",
       "tools": [
         "get_activities",
         "get_activities_by_date",
@@ -6283,7 +6283,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "comms",
-      "description": "Email MCP server with full IMAP + SMTP support, read, search, send, manage, and organize email from any AI assistant via the Model Context Protocol.",
+      "description": "Email MCP server with full IMAP + SMTP support — read, search, send, manage, and organize email from any AI assistant via the Model Context Protocol.",
       "tools": [
         "list_accounts",
         "list_mailboxes",
@@ -6551,7 +6551,7 @@
       "stars_are_parent_repo": false,
       "official": true,
       "category": "search",
-      "description": "Official Search1API MCP server for web search, news, crawling, sitemaps, and trends, hosted with OAuth 2.1 or local via npm.",
+      "description": "Official Search1API MCP server for web search, news, crawling, sitemaps, and trends—hosted with OAuth 2.1 or local via npm.",
       "tools": [
         "max_results",
         "search_service",
@@ -6758,7 +6758,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "finance",
-      "description": "Indian stock market MCP server for NSE & BSE, 62 tools (69 with aliases) for about 8,000 stocks: live quotes, financials, technicals, 346-ratio screener, FII/DII flows, option chains & IV, filings, IPOs & portfolio....",
+      "description": "Indian stock market MCP server for NSE & BSE — 62 tools (69 with aliases) for about 8,000 stocks: live quotes, financials, technicals, 346-ratio screener, FII/DII flows, option chains & IV, filings, IPOs & portfolio....",
       "tools": [
         "search_stocks",
         "screen_stocks",
@@ -6980,7 +6980,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "browser",
-      "description": "CLI, MCP server, and npm library that turns any website into an API, no docs, no SDK, no browser.",
+      "description": "CLI, MCP server, and npm library that turns any website into an API — no docs, no SDK, no browser.",
       "tools": [
         "apitap_browse",
         "apitap_peek",
@@ -7238,7 +7238,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "ai-llm",
-      "description": "MCP server for reading and writing HWP/HWPX (Korean Hangul) documents, built on rhwp. 34 tools, Claude/Cursor/ChatGPT compatible.",
+      "description": "MCP server for reading and writing HWP/HWPX (Korean Hangul) documents — built on rhwp. 34 tools, Claude/Cursor/ChatGPT compatible.",
       "tools": [
         "read_hwp",
         "hwp_redact",
@@ -7457,7 +7457,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "design-media",
-      "description": "多模型视觉理解 MCP 服务器，为不支持图片理解的 AI 编码模型提供视觉能力：分析截图、报错、UI 与文档，可接入多家主流视觉大模型。Multi-model vision MCP server that adds image understanding to AI coding models without native vision, analyze screenshots, errors, UI and...",
+      "description": "多模型视觉理解 MCP 服务器，为不支持图片理解的 AI 编码模型提供视觉能力：分析截图、报错、UI 与文档，可接入多家主流视觉大模型。Multi-model vision MCP server that adds image understanding to AI coding models without native vision — analyze screenshots, errors, UI and...",
       "tools": [
         "image_source",
         "task_type",
@@ -7498,7 +7498,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "ai-llm",
-      "description": "Causal memory layer for AI agents, MCP server that records decision→outcome relationships. Survives compaction.",
+      "description": "Causal memory layer for AI agents — MCP server that records decision→outcome relationships. Survives compaction.",
       "tools": [
         "record_decision",
         "search_causal",
@@ -7636,7 +7636,7 @@
       "stars_are_parent_repo": false,
       "official": false,
       "category": "ai-llm",
-      "description": "mcp-servers-for-revit, 80+ AI automation tools for Autodesk Revit via Model Context Protocol (Revit 2023-2026).",
+      "description": "mcp-servers-for-revit — 80+ AI automation tools for Autodesk Revit via Model Context Protocol (Revit 2023-2026).",
       "tools": [
         "get_project_info",
         "get_current_view_info",
@@ -7881,7 +7881,7 @@
       "stars_are_parent_repo": false,
       "official": true,
       "category": "comms",
-      "description": "Official Mailtrap MCP server, over 125 tools to send email from Claude, Cursor, VS Code & other AI assistants. Send transactional and bulk email, test in Email Sandbox, manage templates, contacts, domains and...",
+      "description": "Official Mailtrap MCP server — over 125 tools to send email from Claude, Cursor, VS Code & other AI assistants. Send transactional and bulk email, test in Email Sandbox, manage templates, contacts, domains and...",
       "tools": [
         "create-sandbox-inbox",
         "get-sandbox-inbox",
