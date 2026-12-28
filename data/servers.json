@@ -8116,6 +8116,31 @@
         "trending_posts"
       ],
       "badge_url": "https://redcopilot.certifiedkarma.com/"
+    },
+    {
+      "slug": "baywick-property-market",
+      "name": "Baywick Property Market",
+      "profile": null,
+      "repo": null,
+      "docs": "https://www.baywick.co.uk/developers/mcp/",
+      "website": "https://www.baywick.co.uk/",
+      "stars": null,
+      "stars_are_parent_repo": false,
+      "official": false,
+      "category": "search",
+      "description": "Hosted, read-only server for sold house prices in England and Wales, with postcode district and budget comparisons and the evidence behind home estimates.",
+      "endpoint": "https://www.baywick.co.uk/mcp/",
+      "tools": [
+        "get_coverage",
+        "find_districts_by_budget",
+        "compare_postcode_districts",
+        "compare_resales",
+        "what_changed",
+        "find_home",
+        "explain_home_estimate",
+        "compare_viewings"
+      ],
+      "badge_url": "https://www.baywick.co.uk/developers/mcp/"
     }
   ]
 }
