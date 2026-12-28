@@ -7,7 +7,7 @@
 
 A curated list of Model Context Protocol (MCP) servers for the AI agents and coding platforms developers use in 2026, including Grok Bot, Claude Code, Cursor, Codex, Windsurf, Muse, T3 Code, ChatGPT, and Claude. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **404 servers** (146 official vendor servers and 258 community servers) (3 verified). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-23; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **405 servers** (147 official vendor servers and 258 community servers) (4 verified). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-23; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
 Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
@@ -17,7 +17,7 @@ Know a server that belongs here? **[Submit it with a pull request](#how-to-submi
 - [Developer Tools](#developer-tools) (41)
 - [AI & Agents](#ai--agents) (39)
 - [Cloud & DevOps](#cloud--devops) (34)
-- [Search & Research](#search--research) (33)
+- [Search & Research](#search--research) (34)
 - [Browser Automation](#browser-automation) (31)
 - [Databases](#databases) (31)
 - [Productivity & Project Management](#productivity--project-management) (31)
@@ -218,6 +218,7 @@ Kubernetes, Terraform, cloud providers and deployment. [See this category on bes
 Web search, news and research APIs for agents. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/search).
 
 - **[Influtics MCP](https://github.com/Influtics/influtics-plugin)** · `Verified` · `Official` · [GitHub](https://github.com/Influtics/influtics-plugin) · ★ 0 — Official Influtics MCP server to track influencer videos and creator profiles across 11 social platforms, query real-time and historical analytics with daily increments, and manage campaigns and shared reports.
+- **[Baywick Property Market](https://www.baywick.co.uk/developers/mcp/)** · `Verified` · `Official` · [Vendor docs](https://www.baywick.co.uk/developers/mcp/) — Hosted, read-only server for sold house prices in England and Wales, with postcode district and budget comparisons and the evidence behind home estimates.
 - **[Maestro B2B Ad Library](https://bestmcpservers.ai/servers/maestro-b2b-ad-library)** · `Verified` · `Official` · [Vendor docs](https://maestrogtm.com/b2b-ad-library/connect/) — Official Maestro MCP server to search B2B ads across LinkedIn, Meta, Google and TikTok by phrase or advertiser, compare brands, and check where each ad sends the reader.
 - **[Exa MCP](https://bestmcpservers.ai/servers/exa)** · `Official` · [GitHub](https://github.com/exa-labs/exa-mcp-server) · ★ 5,331 — Web search, content fetching and multi-step research from Exa.
 - **[Paper Search MCP](https://github.com/openags/paper-search-mcp)** · [GitHub](https://github.com/openags/paper-search-mcp) · ★ 3,356 — MCP, CLI, Skills for searching and downloading academic papers from multiple sources like arXiv, PubMed, bioRxiv, etc.
