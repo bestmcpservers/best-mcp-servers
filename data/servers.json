@@ -8142,6 +8142,32 @@
       ],
       "badge_url": "https://www.baywick.co.uk/developers/mcp/",
       "tier": "verified"
+    },
+    {
+      "slug": "plinda-mcp",
+      "name": "Plinda MCP",
+      "profile": null,
+      "repo": "https://github.com/plindacom/plinda-mcp",
+      "docs": "https://app.plinda.com/docs/mcp",
+      "website": "https://plinda.com/en/mcp/",
+      "stars": 0,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "search",
+      "description": "Hosted server that checks whether AI assistants recommend a brand, compares it with competitors, and shows which sources AI answers cite.",
+      "endpoint": "https://app.plinda.com/mcp",
+      "tools": [
+        "check_ai_visibility",
+        "get_ai_visibility_report",
+        "list_sites_ai_cites",
+        "find_wrong_ai_claims",
+        "check_ai_crawlers",
+        "list_brand_mentions",
+        "get_next_steps",
+        "compare_before_and_after"
+      ],
+      "badge_url": "https://plinda.com/en/mcp/",
+      "tier": "verified"
     }
   ]
 }
