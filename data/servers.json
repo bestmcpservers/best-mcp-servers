@@ -8069,7 +8069,7 @@
         "get_account_info",
         "check_limits"
       ],
-      "badge_url": "https://github.com/Influtics/influtics-plugin"
+      "badge_url": "https://www.influtics.com/integrations/mcp"
     },
     {
       "slug": "martllm",
