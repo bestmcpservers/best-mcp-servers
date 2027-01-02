@@ -69,6 +69,7 @@ class BadgeFinder(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.inert, self.link, self.verified, self.restricted = [], None, False, False
+        self.homepage = False
 
     def handle_starttag(self, tag, attrs):
         if self.inert:
@@ -78,8 +79,12 @@ class BadgeFinder(HTMLParser):
             self.inert.append(tag)
         elif tag == "a":
             ours = our_address(attrs.get("href", ""))
+            self.homepage = ours and homepage_address(attrs.get("href", ""))
             self.link = set(attrs.get("rel", "").lower().split()) if ours else None
-        elif tag == "img" and self.link is not None and our_address(attrs.get("src", ""), badge=True):
+        elif tag == "img" and self.link is not None and (
+            our_address(attrs.get("src", ""), badge=True)
+            or (self.homepage and attrs.get("src", "").strip() and attrs.get("alt", "").strip() in BADGE_ALTS)
+        ):
             if self.link & {"nofollow", "ugc", "sponsored"}:
                 self.restricted = True
             else:
@@ -93,6 +98,15 @@ class BadgeFinder(HTMLParser):
                 self.inert.pop()
         elif tag == "a":
             self.link = None
+
+
+# Images with these alt texts can also be copies hosted by the maker.
+BADGE_ALTS = {"BestMCPServers", "Listed on BestMCPServers.ai"}
+
+
+def homepage_address(url):
+    parsed = urlparse(url.strip())
+    return parsed.path in ("", "/") and not parsed.params and not parsed.query and not parsed.fragment
 
 
 def our_address(url, badge=False):

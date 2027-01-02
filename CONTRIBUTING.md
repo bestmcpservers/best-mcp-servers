@@ -75,6 +75,8 @@ HTML for any public page on your website or docs domain:
 </a>
 ```
 
+You can also host an identical copy of the badge image on your own website. Keep the alt text `BestMCPServers` and the link to `https://bestmcpservers.ai`.
+
 Keep the badge linked to `https://bestmcpservers.ai`. Listing pages can return 404 until a listing is published, so the homepage link is the one that always works.
 
 ## Automated checks
