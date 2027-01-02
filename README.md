@@ -7,7 +7,7 @@
 
 A curated list of Model Context Protocol (MCP) servers for the AI agents and coding platforms developers use in 2026, including Grok Bot, Claude Code, Cursor, Codex, Windsurf, Muse, T3 Code, ChatGPT, and Claude. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **406 servers** (148 official vendor servers and 258 community servers) (5 verified). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-23; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **407 servers** (149 official vendor servers and 258 community servers) (6 verified). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-23; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
 Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
@@ -20,8 +20,8 @@ Know a server that belongs here? **[Submit it with a pull request](#how-to-submi
 - [Cloud & DevOps](#cloud--devops) (34)
 - [Browser Automation](#browser-automation) (31)
 - [Databases](#databases) (31)
+- [Finance & Payments](#finance--payments) (31)
 - [Productivity & Project Management](#productivity--project-management) (31)
-- [Finance & Payments](#finance--payments) (30)
 - [Security](#security) (25)
 - [Communication & Messaging](#communication--messaging) (24)
 - [Monitoring & Observability](#monitoring--observability) (18)
@@ -325,6 +325,42 @@ Query and manage Postgres, MySQL, MongoDB, vector stores and more. [See this cat
 - **[Pinecone MCP](https://github.com/pinecone-io/pinecone-mcp)** · `Official` · [GitHub](https://github.com/pinecone-io/pinecone-mcp) · ★ 73 — Connect your Pinecone projects to Cursor, Claude, and other AI assistants.
 - **[Upstash MCP](https://github.com/upstash/mcp-server)** · `Official` · [GitHub](https://github.com/upstash/mcp-server) · ★ 62 — Official Upstash MCP server for managing serverless Redis databases, backups, and operations via natural language.
 
+## Finance & Payments
+
+Payments, accounting and market data.
+
+- **[Sidechair](https://sidechair.trading/mcp)** · `Verified` · `Official` · [Vendor docs](https://sidechair.trading/mcp) — Read-only MCP server: lessons, price bars, watchlist and options levels in Claude, ChatGPT, Cursor and Claude Code.
+- **[CCXT MCP](https://bestmcpservers.ai/servers/ccxt)** · `Official` · [GitHub](https://github.com/ccxt/ccxt) · ★ 45,209 (parent repo) — Market data, balances and trading across 100+ crypto exchanges.
+- **[Financetoolkit MCP](https://github.com/JerBouma/FinanceToolkit)** · [GitHub](https://github.com/JerBouma/FinanceToolkit) · ★ 5,662 — Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bonds, econometrics.
+- **[Trading MCP](https://bestmcpservers.ai/servers/tradingmcp)** · [GitHub](https://github.com/atilaahmettaner/tradingmcp) · ★ 5,426 — MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools.
+- **[Opennews MCP](https://github.com/6551Team/opennews-mcp)** · [GitHub](https://github.com/6551Team/opennews-mcp) · ★ 2,454 — News Aggregation · AI Ratings · Trading Signals · Real-time Updates.
+- **[Stripe MCP](https://bestmcpservers.ai/servers/stripe)** · `Official` · [GitHub](https://github.com/stripe/agent-toolkit) · ★ 2,133 (parent repo) — Stripe's hosted MCP server for payments, customers and billing.
+- **[Contextplus MCP](https://github.com/forloopcodes/contextplus)** · [GitHub](https://github.com/forloopcodes/contextplus) · ★ 1,985 — Semantic Intelligence for Large-Scale Engineering. Context+ is an MCP server designed for developers who demand 99% accuracy. By combining RAG, Tree-sitter AST, Spectral.
+- **[Aktools MCP](https://bestmcpservers.ai/servers/aktools)** · [GitHub](https://github.com/akfamily/aktools) · ★ 1,612 — HTTP API and MCP server for AKShare: fetch financial data from any programming language or AI assistant (Claude, Cursor).
+- **[Alpaca MCP](https://github.com/alpacahq/alpaca-mcp-server)** · [GitHub](https://github.com/alpacahq/alpaca-mcp-server) · ★ 1,219 — Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools.
+- **[Finance MCP](https://github.com/guangxiangdebizi/FinanceMCP)** · [GitHub](https://github.com/guangxiangdebizi/FinanceMCP) · ★ 886 — 这是一个金融领域相关的mcp,本项目通过集成 Tushare API 和 Binance API 为语言模型（如Claude）提供全面的实时金融数据访问能力，支持股票、基金、债券、宏观经济指标、稳定币、虚拟货币等多维度金融数据分析。其中也包含了金融数据查询、财经新闻查询、国家统计局数据查询等.
+- **[Maverick MCP](https://github.com/wshobson/maverick-mcp)** · [GitHub](https://github.com/wshobson/maverick-mcp) · ★ 746 — Stock market MCP server for Yahoo Finance data, technical analysis, portfolio tracking, and Python backtesting. Runs locally with no API key for core tools.
+- **[Borsa MCP](https://github.com/saidsurucu/borsa-mcp)** · [GitHub](https://github.com/saidsurucu/borsa-mcp) · ★ 741 — MCP Server for Turkish & American Stock Exchange and Fund Data.
+- **[Agent Trade Kit MCP](https://github.com/okx/agent-trade-kit)** · `Official` · [GitHub](https://github.com/okx/agent-trade-kit) · ★ 545 — OKX trading MCP server — connect AI agents to spot, swap, futures, options & grid bots via the Model Context Protocol.
+- **[Freee MCP](https://bestmcpservers.ai/servers/freee-mcp)** · `Official` · [GitHub](https://github.com/freee/freee-mcp) · ★ 535 — Model Context Protocol (MCP) server for freee API integration.
+- **[Agent Cockpit](https://bestmcpservers.ai/servers/agent-cockpit)** · [GitHub](https://github.com/chutingyean/Agent-Cockpit) · ★ 527 — Evidence-chain whiteboard + MCP server for AI research agents: every claim traces back to the run and code that produced it. 讓 AI agent 做研究時，每個結論都能追到產生它的程式碼。Claude Code · Codex · Cursor · Gemini CLI.
+- **[Quickbooks Online MCP](https://github.com/intuit/quickbooks-online-mcp-server)** · `Official` · [GitHub](https://github.com/intuit/quickbooks-online-mcp-server) · ★ 481 — The QuickBooks MCP Server lets AI assistants access QuickBooks data via a standard interface. It uses the Model Context Protocol to expose QBO features as callable tools.
+- **[MCP Fiscal Brasil](https://bestmcpservers.ai/servers/mcp-fiscal-brasil)** · [GitHub](https://github.com/DeHor-Labs/mcp-fiscal-brasil) · ★ 472 — Servidor MCP fiscal brasileiro: CNPJ, NF-e, NFS-e, CT-e, SPED, eSocial, Simples Nacional, Reforma 2026. 44 tools, zero-cadastro, tabelas offline. Python.
+- **[Xero MCP Server](https://bestmcpservers.ai/servers/xero-mcp-server)** · `Official` · [GitHub](https://github.com/XeroAPI/xero-mcp-server) · ★ 406 — Official Xero Model Context Protocol (MCP) server for accounting, invoices, contacts, and financial reporting.
+- **[Mcp Massive MCP](https://github.com/massive-com/mcp_massive)** · `Official` · [GitHub](https://github.com/massive-com/mcp_massive) · ★ 405 — An MCP server for Massive.com Financial Market Data.
+- **[Akshare One MCP](https://bestmcpservers.ai/servers/akshare-one-mcp)** · [GitHub](https://github.com/zwldarren/akshare-one-mcp) · ★ 248 — MCP server that provides access to Chinese stock market data using akshare-one.
+- **[Razorpay MCP](https://github.com/razorpay/razorpay-mcp-server)** · `Official` · [GitHub](https://github.com/razorpay/razorpay-mcp-server) · ★ 234 — Razorpay's Official MCP Server.
+- **[Agent Toolkit MCP](https://github.com/paypal/agent-toolkit)** · `Official` · [GitHub](https://github.com/paypal/agent-toolkit) · ★ 206 — PayPal Agent.
+- **[Elysium Chain MCP](https://bestmcpservers.ai/servers/elysium-chain-mcp)** · [GitHub](https://github.com/ElysiumForge-Labs/elysium-chain-mcp) · ★ 178 — MCP server for AI agents to read and interact with Elysium, Kinetiq’s Arbitrum Orbit L2 on Hyperliquid.
+- **[Ynab MCP Server](https://bestmcpservers.ai/servers/ynab-mcp-server)** · [GitHub](https://github.com/calebl/ynab-mcp-server) · ★ 177 — Open-source MCP server for YNAB: a balance forecast with its lowest point, recurring charges found in your history and a year in review, worked out in code. Try it on a made-up budget with no YNAB account (--sample)....
+- **[Nse Bse Indian Stock Market Data MCP](https://bestmcpservers.ai/servers/nse-bse-indian-stock-market-data-mcp)** · [GitHub](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) · ★ 162 — Indian stock market MCP server for NSE & BSE — 62 tools (69 with aliases) for about 8,000 stocks: live quotes, financials, technicals, 346-ratio screener, FII/DII flows, option chains & IV, filings, IPOs & portfolio....
+- **[Octagon MCP Server](https://bestmcpservers.ai/servers/octagon-mcp-server)** · `Official` · [GitHub](https://github.com/OctagonAI/octagon-mcp-server) · ★ 150 — An MCP server for public & prediction markets research. Ask natural-language questions and get structured, source-backed answers across SEC filings, earnings transcripts, company financials, stock & crypto market...
+- **[Dexpaprika MCP](https://bestmcpservers.ai/servers/dexpaprika-mcp)** · [GitHub](https://github.com/coinpaprika/dexpaprika-mcp) · ★ 122 — DexPaprika MCP server: token prices, liquidity pools, OHLCV and DEX activity across 35 chains. Hosted at mcp.dexpaprika.com, no API key to start.
+- **[Lunchmoney MCP](https://bestmcpservers.ai/servers/lunchmoney-mcp)** · [GitHub](https://github.com/akutishevsky/lunchmoney-mcp) · ★ 119 — A Model Context Protocol (MCP) server implementation for LunchMoney, providing programmatic access to personal finance management through LunchMoney's API.
+- **[Order Flow MCP](https://bestmcpservers.ai/servers/order-flow-mcp)** · [GitHub](https://github.com/zadescoxp/order-flow-mcp) · ★ 114 — Open source live mcp server for order flow data.
+- **[Square MCP](https://github.com/square/square-mcp-server)** · `Official` · [GitHub](https://github.com/square/square-mcp-server) · ★ 113 — A Model Context Protocol (MCP) server for square.
+- **[Alchemy MCP](https://bestmcpservers.ai/servers/alchemy)** · `Official` · [GitHub](https://github.com/alchemyplatform/alchemy-mcp-server) · ★ 88 — Hosted MCP server for Alchemy's blockchain APIs and onchain data.
+
 ## Productivity & Project Management
 
 Notes, tasks, calendars and project tools. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/productivity).
@@ -360,41 +396,6 @@ Notes, tasks, calendars and project tools. [See this category on bestmcpservers.
 - **[Contentful MCP](https://github.com/contentful/contentful-mcp-server)** · `Official` · [GitHub](https://github.com/contentful/contentful-mcp-server) · ★ 64 — MCP (Model Context Protocol) server for the Contentful Management API.
 - **[Sharepoint Embedded MCP](https://github.com/microsoft/SharePoint-Embedded-MCP-Server)** · `Official` · [GitHub](https://github.com/microsoft/SharePoint-Embedded-MCP-Server) · ★ 16 — SharePoint Embedded MCP Server.
 - **[Linear MCP](https://bestmcpservers.ai/servers/linear)** · `Official` · [Vendor docs](https://linear.app/docs/mcp) — Linear's hosted MCP server for finding, creating and updating issues.
-
-## Finance & Payments
-
-Payments, accounting and market data.
-
-- **[CCXT MCP](https://bestmcpservers.ai/servers/ccxt)** · `Official` · [GitHub](https://github.com/ccxt/ccxt) · ★ 45,209 (parent repo) — Market data, balances and trading across 100+ crypto exchanges.
-- **[Financetoolkit MCP](https://github.com/JerBouma/FinanceToolkit)** · [GitHub](https://github.com/JerBouma/FinanceToolkit) · ★ 5,662 — Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bonds, econometrics.
-- **[Trading MCP](https://bestmcpservers.ai/servers/tradingmcp)** · [GitHub](https://github.com/atilaahmettaner/tradingmcp) · ★ 5,426 — MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools.
-- **[Opennews MCP](https://github.com/6551Team/opennews-mcp)** · [GitHub](https://github.com/6551Team/opennews-mcp) · ★ 2,454 — News Aggregation · AI Ratings · Trading Signals · Real-time Updates.
-- **[Stripe MCP](https://bestmcpservers.ai/servers/stripe)** · `Official` · [GitHub](https://github.com/stripe/agent-toolkit) · ★ 2,133 (parent repo) — Stripe's hosted MCP server for payments, customers and billing.
-- **[Contextplus MCP](https://github.com/forloopcodes/contextplus)** · [GitHub](https://github.com/forloopcodes/contextplus) · ★ 1,985 — Semantic Intelligence for Large-Scale Engineering. Context+ is an MCP server designed for developers who demand 99% accuracy. By combining RAG, Tree-sitter AST, Spectral.
-- **[Aktools MCP](https://bestmcpservers.ai/servers/aktools)** · [GitHub](https://github.com/akfamily/aktools) · ★ 1,612 — HTTP API and MCP server for AKShare: fetch financial data from any programming language or AI assistant (Claude, Cursor).
-- **[Alpaca MCP](https://github.com/alpacahq/alpaca-mcp-server)** · [GitHub](https://github.com/alpacahq/alpaca-mcp-server) · ★ 1,219 — Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools.
-- **[Finance MCP](https://github.com/guangxiangdebizi/FinanceMCP)** · [GitHub](https://github.com/guangxiangdebizi/FinanceMCP) · ★ 886 — 这是一个金融领域相关的mcp,本项目通过集成 Tushare API 和 Binance API 为语言模型（如Claude）提供全面的实时金融数据访问能力，支持股票、基金、债券、宏观经济指标、稳定币、虚拟货币等多维度金融数据分析。其中也包含了金融数据查询、财经新闻查询、国家统计局数据查询等.
-- **[Maverick MCP](https://github.com/wshobson/maverick-mcp)** · [GitHub](https://github.com/wshobson/maverick-mcp) · ★ 746 — Stock market MCP server for Yahoo Finance data, technical analysis, portfolio tracking, and Python backtesting. Runs locally with no API key for core tools.
-- **[Borsa MCP](https://github.com/saidsurucu/borsa-mcp)** · [GitHub](https://github.com/saidsurucu/borsa-mcp) · ★ 741 — MCP Server for Turkish & American Stock Exchange and Fund Data.
-- **[Agent Trade Kit MCP](https://github.com/okx/agent-trade-kit)** · `Official` · [GitHub](https://github.com/okx/agent-trade-kit) · ★ 545 — OKX trading MCP server — connect AI agents to spot, swap, futures, options & grid bots via the Model Context Protocol.
-- **[Freee MCP](https://bestmcpservers.ai/servers/freee-mcp)** · `Official` · [GitHub](https://github.com/freee/freee-mcp) · ★ 535 — Model Context Protocol (MCP) server for freee API integration.
-- **[Agent Cockpit](https://bestmcpservers.ai/servers/agent-cockpit)** · [GitHub](https://github.com/chutingyean/Agent-Cockpit) · ★ 527 — Evidence-chain whiteboard + MCP server for AI research agents: every claim traces back to the run and code that produced it. 讓 AI agent 做研究時，每個結論都能追到產生它的程式碼。Claude Code · Codex · Cursor · Gemini CLI.
-- **[Quickbooks Online MCP](https://github.com/intuit/quickbooks-online-mcp-server)** · `Official` · [GitHub](https://github.com/intuit/quickbooks-online-mcp-server) · ★ 481 — The QuickBooks MCP Server lets AI assistants access QuickBooks data via a standard interface. It uses the Model Context Protocol to expose QBO features as callable tools.
-- **[MCP Fiscal Brasil](https://bestmcpservers.ai/servers/mcp-fiscal-brasil)** · [GitHub](https://github.com/DeHor-Labs/mcp-fiscal-brasil) · ★ 472 — Servidor MCP fiscal brasileiro: CNPJ, NF-e, NFS-e, CT-e, SPED, eSocial, Simples Nacional, Reforma 2026. 44 tools, zero-cadastro, tabelas offline. Python.
-- **[Xero MCP Server](https://bestmcpservers.ai/servers/xero-mcp-server)** · `Official` · [GitHub](https://github.com/XeroAPI/xero-mcp-server) · ★ 406 — Official Xero Model Context Protocol (MCP) server for accounting, invoices, contacts, and financial reporting.
-- **[Mcp Massive MCP](https://github.com/massive-com/mcp_massive)** · `Official` · [GitHub](https://github.com/massive-com/mcp_massive) · ★ 405 — An MCP server for Massive.com Financial Market Data.
-- **[Akshare One MCP](https://bestmcpservers.ai/servers/akshare-one-mcp)** · [GitHub](https://github.com/zwldarren/akshare-one-mcp) · ★ 248 — MCP server that provides access to Chinese stock market data using akshare-one.
-- **[Razorpay MCP](https://github.com/razorpay/razorpay-mcp-server)** · `Official` · [GitHub](https://github.com/razorpay/razorpay-mcp-server) · ★ 234 — Razorpay's Official MCP Server.
-- **[Agent Toolkit MCP](https://github.com/paypal/agent-toolkit)** · `Official` · [GitHub](https://github.com/paypal/agent-toolkit) · ★ 206 — PayPal Agent.
-- **[Elysium Chain MCP](https://bestmcpservers.ai/servers/elysium-chain-mcp)** · [GitHub](https://github.com/ElysiumForge-Labs/elysium-chain-mcp) · ★ 178 — MCP server for AI agents to read and interact with Elysium, Kinetiq’s Arbitrum Orbit L2 on Hyperliquid.
-- **[Ynab MCP Server](https://bestmcpservers.ai/servers/ynab-mcp-server)** · [GitHub](https://github.com/calebl/ynab-mcp-server) · ★ 177 — Open-source MCP server for YNAB: a balance forecast with its lowest point, recurring charges found in your history and a year in review, worked out in code. Try it on a made-up budget with no YNAB account (--sample)....
-- **[Nse Bse Indian Stock Market Data MCP](https://bestmcpservers.ai/servers/nse-bse-indian-stock-market-data-mcp)** · [GitHub](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) · ★ 162 — Indian stock market MCP server for NSE & BSE — 62 tools (69 with aliases) for about 8,000 stocks: live quotes, financials, technicals, 346-ratio screener, FII/DII flows, option chains & IV, filings, IPOs & portfolio....
-- **[Octagon MCP Server](https://bestmcpservers.ai/servers/octagon-mcp-server)** · `Official` · [GitHub](https://github.com/OctagonAI/octagon-mcp-server) · ★ 150 — An MCP server for public & prediction markets research. Ask natural-language questions and get structured, source-backed answers across SEC filings, earnings transcripts, company financials, stock & crypto market...
-- **[Dexpaprika MCP](https://bestmcpservers.ai/servers/dexpaprika-mcp)** · [GitHub](https://github.com/coinpaprika/dexpaprika-mcp) · ★ 122 — DexPaprika MCP server: token prices, liquidity pools, OHLCV and DEX activity across 35 chains. Hosted at mcp.dexpaprika.com, no API key to start.
-- **[Lunchmoney MCP](https://bestmcpservers.ai/servers/lunchmoney-mcp)** · [GitHub](https://github.com/akutishevsky/lunchmoney-mcp) · ★ 119 — A Model Context Protocol (MCP) server implementation for LunchMoney, providing programmatic access to personal finance management through LunchMoney's API.
-- **[Order Flow MCP](https://bestmcpservers.ai/servers/order-flow-mcp)** · [GitHub](https://github.com/zadescoxp/order-flow-mcp) · ★ 114 — Open source live mcp server for order flow data.
-- **[Square MCP](https://github.com/square/square-mcp-server)** · `Official` · [GitHub](https://github.com/square/square-mcp-server) · ★ 113 — A Model Context Protocol (MCP) server for square.
-- **[Alchemy MCP](https://bestmcpservers.ai/servers/alchemy)** · `Official` · [GitHub](https://github.com/alchemyplatform/alchemy-mcp-server) · ★ 88 — Hosted MCP server for Alchemy's blockchain APIs and onchain data.
 
 ## Security
 
