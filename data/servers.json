@@ -8168,6 +8168,39 @@
       ],
       "badge_url": "https://plinda.com/en/mcp/",
       "tier": "verified"
+    },
+    {
+      "slug": "sidechair",
+      "name": "Sidechair",
+      "profile": null,
+      "repo": null,
+      "docs": "https://sidechair.trading/mcp",
+      "website": "https://sidechair.trading/",
+      "stars": null,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "finance",
+      "description": "Read-only MCP server: lessons, price bars, watchlist and options levels in Claude, ChatGPT, Cursor and Claude Code.",
+      "endpoint": "https://sidechair.trading/edu-api/mcp",
+      "tools": [
+        "whoami",
+        "search_symbols",
+        "get_bars",
+        "get_watchlist",
+        "list_courses",
+        "get_lesson",
+        "glossary",
+        "explain",
+        "list_strategies",
+        "get_strategy",
+        "get_levels",
+        "get_book",
+        "run_options_backtest",
+        "get_gamma",
+        "get_flow"
+      ],
+      "badge_url": "https://sidechair.trading/featured",
+      "tier": "verified"
     }
   ]
 }
