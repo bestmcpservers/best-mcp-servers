@@ -255,6 +255,27 @@ class Badge(unittest.TestCase):
         for html in (f"{a}us</a>{self.IMG}", f"<textarea>{a}{self.IMG}</a></textarea>", f"<!-- {a}{self.IMG}</a> -->", f"<template>{a}{self.IMG}</a></template>", f"&lt;a href=https://bestmcpservers.ai&gt;{self.IMG}", f'<a rel="nofollow" href="https://bestmcpservers.ai">{self.IMG}</a>', f'<a href="https://evil.example/?bestmcpservers.ai">{self.IMG}</a>', f'<a href="https://bestmcpservers.ai.evil.example">{self.IMG}</a>', f'<input value=\'{a}{self.IMG}</a>\'>'):
             self.assertFalse(self.verified(html), html)
 
+    def test_badge_can_be_hosted_by_the_maker(self):
+        for href in ("https://bestmcpservers.ai", "https://bestmcpservers.ai/"):
+            for src in ("/m/featured-bestmcpservers-v1.svg", "https://acme.dev/badge.svg", "badge.svg"):
+                for alt in ("BestMCPServers", "Listed on BestMCPServers.ai"):
+                    html = f'<a href="{href}"><img src="{src}" alt="{alt}"></a>'
+                    self.assertTrue(self.verified(html), html)
+
+    def test_maker_hosted_badge_still_needs_the_right_link_and_image(self):
+        img = '<img src="/m/badge.svg" alt="BestMCPServers">'
+        self.assertFalse(self.verified(img))
+        for href in ("https://acme.dev/", "https://bestmcpservers.ai/servers/acme", "https://bestmcpservers.ai.evil.example/", "http://bestmcpservers.ai/", "https://bestmcpservers.ai/?ref=acme"):
+            html = f'<a href="{href}">{img}</a>'
+            self.assertFalse(self.verified(html), html)
+        a = '<a href="https://bestmcpservers.ai">'
+        for content in ("BestMCPServers", '<img src="/other.svg">', '<img src="/other.svg" alt="Another directory">', '<img alt="BestMCPServers">'):
+            html = f"{a}{content}</a>"
+            self.assertFalse(self.verified(html), html)
+        for wrapper in ("textarea", "template"):
+            self.assertFalse(self.verified(f"<{wrapper}>{a}{img}</a></{wrapper}>"))
+        self.assertFalse(self.verified(f'<a rel="sponsored" href="https://bestmcpservers.ai">{img}</a>'))
+
     def test_only_on_the_projects_own_site(self):
         entry = {"website": "https://acme.dev", "docs": "https://github.com/acme/new#readme", "repo": "https://github.com/acme/new"}
         for url in ("https://acme.dev/", "https://docs.acme.dev/mcp", "https://acme.github.io/new/"):
